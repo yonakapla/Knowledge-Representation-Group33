@@ -25,6 +25,8 @@
 
     <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/R7tjI5bCpZf1vMiheXxzUOm">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:range rdf:resource="http://webprotege.stanford.edu/R8aiJx0GhAgJ6ztyDcReSVG"/>
         <rdfs:label>hasIngredient</rdfs:label>
     </owl:ObjectProperty>
     
@@ -34,7 +36,7 @@
 
     <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs">
         <rdfs:subPropertyOf rdf:resource="http://webprotege.stanford.edu/R7tjI5bCpZf1vMiheXxzUOm"/>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasPart</rdfs:label>
+        <rdfs:label>hasPart</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -63,6 +65,7 @@
 
     <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
         <rdfs:label>madeFrom</rdfs:label>
     </owl:ObjectProperty>
     
@@ -72,6 +75,7 @@
 
     <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/RDhYr0NUFU8SY63IGczUsp8">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label>preparedBy</rdfs:label>
     </owl:ObjectProperty>
     
@@ -81,7 +85,8 @@
 
     <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/RDrqOAQ3nMk39IkwBV70ja0">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">servedIn</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:label>servedIn</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -99,7 +104,9 @@
 
     <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/RVns0Av8a7rWCstTOuQL8J">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasGarnish</rdfs:label>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:range rdf:resource="http://webprotege.stanford.edu/R82Ja5bwH14QTaIy01EElOj"/>
+        <rdfs:label>hasGarnish</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -108,7 +115,7 @@
 
     <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/RVqXDRBB6KZ3p2KaXdSD2G">
         <rdfs:subPropertyOf rdf:resource="http://webprotege.stanford.edu/R7tjI5bCpZf1vMiheXxzUOm"/>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasAccent</rdfs:label>
+        <rdfs:label>hasAccent</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -464,7 +471,7 @@
                 </owl:allValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OldFashioned</rdfs:label>
+        <rdfs:label>OldFashioned</rdfs:label>
     </owl:Class>
     
 
@@ -506,6 +513,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R7d3UZzhKUyyZ9wXQopWAm6">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RDtbIWlXFs1nT5zYL2gZCtK"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R9PsmonKUjdTPd9FvxO8mpb"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Rum</rdfs:label>
     </owl:Class>
     
@@ -610,7 +623,7 @@
                 </owl:allValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LastWord</rdfs:label>
+        <rdfs:label>LastWord</rdfs:label>
     </owl:Class>
     
 
@@ -673,7 +686,7 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R7vzJTb4n6qDaUA9uFPpyvI">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCYpxqZ5S0ec94tjl0Bm7Fl"/>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CanadianWhisky</rdfs:label>
+        <rdfs:label>CanadianWhisky</rdfs:label>
     </owl:Class>
     
 
@@ -681,7 +694,7 @@
     <!-- http://webprotege.stanford.edu/R82Ja5bwH14QTaIy01EElOj -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R82Ja5bwH14QTaIy01EElOj">
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Garnish</rdfs:label>
+        <rdfs:label>Garnish</rdfs:label>
     </owl:Class>
     
 
@@ -753,7 +766,13 @@
                 </owl:allValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CorpseReviverNo2</rdfs:label>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVqXDRBB6KZ3p2KaXdSD2G"/>
+                <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/RCMRIfsFOJYbrPsU0nn99i6"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label>CorpseReviverNo2</rdfs:label>
     </owl:Class>
     
 
@@ -989,6 +1008,12 @@
                 </owl:allValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVqXDRBB6KZ3p2KaXdSD2G"/>
+                <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/RBJftfWwGnTlVCO58WAWj0"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Bijou</rdfs:label>
     </owl:Class>
     
@@ -1068,7 +1093,7 @@
                 <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/REfkOz2DWu3KPuIFS82sXv"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NegroniSbagliato</rdfs:label>
+        <rdfs:label>NegroniSbagliato</rdfs:label>
     </owl:Class>
     
 
@@ -1083,7 +1108,7 @@
                 <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RDf0WY2NmMT3B6LO468bW9p"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cream</rdfs:label>
+        <rdfs:label>Cream</rdfs:label>
     </owl:Class>
     
 
@@ -1110,6 +1135,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R8YDILHMs7jzTjinpu9Nawp">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCc1faIw9Ixw2QySSUHruw0"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R8rmxU1zhIimIbDVQTibB3g"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Cointreau</rdfs:label>
     </owl:Class>
     
@@ -1348,6 +1379,12 @@
                 </owl:allValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVqXDRBB6KZ3p2KaXdSD2G"/>
+                <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/RBkR2U7WdCBDMvoUYvbcHcr"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Americano</rdfs:label>
     </owl:Class>
     
@@ -1465,7 +1502,13 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R9v9sKtQI132HDJ7KTwstWD">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCc1faIw9Ixw2QySSUHruw0"/>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Licor43</rdfs:label>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RCyip7BNgStb9b4BfBuljyR"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label>Licor43</rdfs:label>
     </owl:Class>
     
 
@@ -1474,6 +1517,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R9vwdJdHVFNZ5mnZYRAAOqR">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R7SEqYZf3T73GpmHlk1946z"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RCyip7BNgStb9b4BfBuljyR"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>FernetBranca</rdfs:label>
     </owl:Class>
     
@@ -1524,6 +1573,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RB9ZCTE0CzVrwcR0j9ycVJ8">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RDrPR5qDB1hq63n9SWUYbeV"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/RB9HaKocbhWgkgVB0HGz1yD"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>LimeJuice</rdfs:label>
     </owl:Class>
     
@@ -1533,6 +1588,18 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RBFI7cJgKlXGxhtkUqu3asl">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R7SEqYZf3T73GpmHlk1946z"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R8rmxU1zhIimIbDVQTibB3g"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RCyip7BNgStb9b4BfBuljyR"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Aperol</rdfs:label>
     </owl:Class>
     
@@ -1647,7 +1714,7 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RBXkcMYCjxaKbGUrpqLhWlo">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RX0CbSrxdmsiIGjFbLRBHv"/>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Corn</rdfs:label>
+        <rdfs:label>Corn</rdfs:label>
     </owl:Class>
     
 
@@ -1718,7 +1785,7 @@
                 </owl:allValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">FiftyFiftyMartini</rdfs:label>
+        <rdfs:label>FiftyFiftyMartini</rdfs:label>
     </owl:Class>
     
 
@@ -1801,6 +1868,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RCMRIfsFOJYbrPsU0nn99i6">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RDtbIWlXFs1nT5zYL2gZCtK"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RCyip7BNgStb9b4BfBuljyR"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Absinthe</rdfs:label>
     </owl:Class>
     
@@ -1810,6 +1883,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RCReiYxbxXorA0piMR5Hgu">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCc1faIw9Ixw2QySSUHruw0"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RCyip7BNgStb9b4BfBuljyR"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>YellowChartreuse</rdfs:label>
     </owl:Class>
     
@@ -1828,6 +1907,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RCYpxqZ5S0ec94tjl0Bm7Fl">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RDtbIWlXFs1nT5zYL2gZCtK"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RX0CbSrxdmsiIGjFbLRBHv"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
@@ -1867,6 +1952,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RCo6KsJVVTnMSBW2fWFopP5">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R7SEqYZf3T73GpmHlk1946z"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RCyip7BNgStb9b4BfBuljyR"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>AmaroNonino</rdfs:label>
     </owl:Class>
     
@@ -1913,7 +2004,7 @@
     <owl:Class rdf:about="http://webprotege.stanford.edu/RCzUoAbZNTL9YBAVPz7U7xE">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9fqRLN4iJLesYlNF5tVlsh"/>
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9x1dlwTBAfcrnFHTkdpmu"/>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dairy</rdfs:label>
+        <rdfs:label>Dairy</rdfs:label>
     </owl:Class>
     
 
@@ -1922,6 +2013,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RCzmpPrgW4WPhApVN6vuf0Z">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RDrPR5qDB1hq63n9SWUYbeV"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/R76xj45q4mlkP0G9Uviq87f"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>LemonJuice</rdfs:label>
     </owl:Class>
     
@@ -2018,6 +2115,18 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RDMqjFBTOMax3raSP4hu5Jg">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R7SEqYZf3T73GpmHlk1946z"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R8rmxU1zhIimIbDVQTibB3g"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RCyip7BNgStb9b4BfBuljyR"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Campari</rdfs:label>
     </owl:Class>
     
@@ -2036,6 +2145,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RDSlBAHtQ4vWGrWRJ74SZiz">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RDrPR5qDB1hq63n9SWUYbeV"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/R8rmxU1zhIimIbDVQTibB3g"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>OrangeJuice</rdfs:label>
     </owl:Class>
     
@@ -2135,6 +2250,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RDhiwB3lCiBJ5jVVyEMNxfl">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCc1faIw9Ixw2QySSUHruw0"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R0cmeavdQjpL0uXYUdx2Lm"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Maraschino</rdfs:label>
     </owl:Class>
     
@@ -2144,7 +2265,13 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RDjs1nFaZXkqmmbE21T72tn">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCc1faIw9Ixw2QySSUHruw0"/>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CherryLiqueur</rdfs:label>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R0cmeavdQjpL0uXYUdx2Lm"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label>CherryLiqueur</rdfs:label>
     </owl:Class>
     
 
@@ -2153,6 +2280,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RDpIOlhOx1rypX22aOylkE">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCc1faIw9Ixw2QySSUHruw0"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RCyip7BNgStb9b4BfBuljyR"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>GreenChartreuse</rdfs:label>
     </owl:Class>
     
@@ -2211,6 +2344,12 @@
                 </owl:allValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVqXDRBB6KZ3p2KaXdSD2G"/>
+                <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/R9vwdJdHVFNZ5mnZYRAAOqR"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>HankyPanky</rdfs:label>
     </owl:Class>
     
@@ -2220,6 +2359,18 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RDrPR5qDB1hq63n9SWUYbeV">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R6tzdAXEOp8K2rQ6Tnfq35"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RDemUbsjotHEIv3hocsPEqg"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/RDemUbsjotHEIv3hocsPEqg"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>CitrusJuice</rdfs:label>
     </owl:Class>
     
@@ -2697,7 +2848,7 @@
                 </owl:allValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KingstonNegroni</rdfs:label>
+        <rdfs:label>KingstonNegroni</rdfs:label>
     </owl:Class>
     
 
@@ -2838,6 +2989,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/Rsj18KJYzEDg9zjg0frfw6">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RRFaM2AIotEaA14igYK3TC"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R9PsmonKUjdTPd9FvxO8mpb"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Sugar</rdfs:label>
     </owl:Class>
     
@@ -2970,7 +3127,7 @@
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVns0Av8a7rWCstTOuQL8J"/>
-                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RBOp1voWzB1Kiulrqp9x2uV"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R8kjNrt2xaECNE6zR0uNQFb"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -3016,5 +3173,5 @@
 
 
 
-<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
 
