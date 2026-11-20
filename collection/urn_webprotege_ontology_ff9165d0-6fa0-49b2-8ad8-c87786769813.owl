@@ -189,12 +189,6 @@
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVns0Av8a7rWCstTOuQL8J"/>
-                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R9ppuClBF4qwtneT0oBWl04"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVns0Av8a7rWCstTOuQL8J"/>
                 <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RkxYwXFOPBJksZXiOxa6e5"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -603,12 +597,6 @@
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVns0Av8a7rWCstTOuQL8J"/>
-                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RkxYwXFOPBJksZXiOxa6e5"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
                 <owl:allValuesFrom>
                     <owl:Class>
@@ -978,7 +966,7 @@
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVns0Av8a7rWCstTOuQL8J"/>
-                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R0cmeavdQjpL0uXYUdx2Lm"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R9ppuClBF4qwtneT0oBWl04"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -1177,13 +1165,13 @@
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
-                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RDAgYDNDaOHqmsqmB5U3h3l"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RCE9wFAJcDtH8qopp3iykyg"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
-                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RQjaCNiRpJQbauPCihR4tN"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RDAgYDNDaOHqmsqmB5U3h3l"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -1205,8 +1193,8 @@
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://webprotege.stanford.edu/R8QjBWDUkdpvazoRWn0mwFN"/>
+                            <rdf:Description rdf:about="http://webprotege.stanford.edu/RCE9wFAJcDtH8qopp3iykyg"/>
                             <rdf:Description rdf:about="http://webprotege.stanford.edu/RDAgYDNDaOHqmsqmB5U3h3l"/>
-                            <rdf:Description rdf:about="http://webprotege.stanford.edu/RQjaCNiRpJQbauPCihR4tN"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -1353,8 +1341,7 @@
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
-                            <rdf:Description rdf:about="http://webprotege.stanford.edu/R7qx75xpm2ES1M5H9Gn7H4k"/>
-                            <rdf:Description rdf:about="http://webprotege.stanford.edu/R7vzJTb4n6qDaUA9uFPpyvI"/>
+                            <rdf:Description rdf:about="http://webprotege.stanford.edu/RBG8bH9CpOpkTtTisq4c7yy"/>
                             <rdf:Description rdf:about="http://webprotege.stanford.edu/RDMqjFBTOMax3raSP4hu5Jg"/>
                         </owl:unionOf>
                     </owl:Class>
