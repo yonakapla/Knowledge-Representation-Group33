@@ -1,0 +1,125 @@
+type,term
+Cocktails,50/50 Martini
+Cocktails,Alexander
+Cocktails,Americano
+Cocktails,Angel Face
+Cocktails,Bijou
+Cocktails,Blood and Sand
+Cocktails,Carajillo
+Cocktails,Contessa
+Cocktails,Corpse Reviver No. 2
+Cocktails,Final Ward
+Cocktails,Grasshopper
+Cocktails,Hanky Panky
+Cocktails,Kingston Negroni
+Cocktails,La Condesa
+Cocktails,Last Word
+Cocktails,Mezcal Negroni
+Cocktails,Milano-Torino
+Cocktails,Mimosa
+Cocktails,Naked and Famous
+Cocktails,Negroni
+Cocktails,Negroni Sbagliato
+Cocktails,Old Pal
+Cocktails,Old-Fashioned
+Cocktails,Paper Plane
+Cocktails,Sazerac
+Ingredients,absinthe
+Ingredients,Amaro Nonino
+Ingredients,Angostura bitters
+Ingredients,Aperol
+Ingredients,apricot brandy
+Ingredients,bourbon
+Ingredients,calvados
+Ingredients,Campari
+Ingredients,Canadian whisky
+Ingredients,cherry liqueur
+Ingredients,cognac
+Ingredients,Cointreau
+Ingredients,cream
+Ingredients,cr√®me de cacao
+Ingredients,cr√®me de menthe
+Ingredients,dry vermouth
+Ingredients,espresso
+Ingredients,Fernet-Branca
+Ingredients,gin
+Ingredients,green Chartreuse
+Ingredients,Jamaican rum
+Ingredients,lemon juice
+Ingredients,Licor 43
+Ingredients,Lillet Blanc
+Ingredients,lime juice
+Ingredients,maraschino
+Ingredients,mezcal
+Ingredients,orange bitters
+Ingredients,orange juice
+Ingredients,Peychaud's bitters
+Ingredients,prosecco
+Ingredients,rye whiskey
+Ingredients,Scotch
+Ingredients,soda water
+Ingredients,sugar
+Ingredients,sweet vermouth
+Ingredients,yellow Chartreuse
+Garnishes,cherry garnish
+Garnishes,lemon garnish
+Garnishes,nutmeg
+Garnishes,olive garnish
+Garnishes,orange garnish
+Glasses,cocktail glass
+Glasses,coupe
+Glasses,flute
+Glasses,old fashioned glass
+Methods,built
+Methods,shaken
+Methods,stirred
+General terms,cocktail
+General terms,ingredient
+General terms,part
+General terms,accent
+General terms,garnish
+General terms,glass
+General terms,stemmed glass
+General terms,stem
+General terms,method
+General terms,spirit
+General terms,liqueur
+General terms,bitters
+General terms,vermouth
+General terms,fortified wine
+General terms,wine
+General terms,whiskey
+General terms,sweetener
+General terms,mixer
+General terms,juice
+General terms,citrus
+General terms,fruit
+General terms,orange
+General terms,lemon
+General terms,lime
+General terms,grape
+General terms,grain
+General terms,allergen
+General terms,dairy
+General terms,bar
+General terms,bottle
+General terms,aromatised wine
+General terms,bitter liqueur
+General terms,brandy
+General terms,rum
+General terms,sparkling wine
+General terms,agave
+General terms,sugarcane
+General terms,apple
+General terms,coffee
+General terms,milk
+General terms,herbs
+Relations,has part
+Relations,has accent
+Relations,has garnish
+Relations,made from
+Relations,contains
+Relations,served in
+Relations,prepared by
+Relations,has component
+Relations,has in stock
