@@ -3186,6 +3186,39 @@
     
 
 
+    <!-- urn:webprotege:ontology:ff9165d0-6fa0-49b2-8ad8-c87786769813#InStock -->
+
+    <owl:Class rdf:about="urn:webprotege:ontology:ff9165d0-6fa0-49b2-8ad8-c87786769813#InStock">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8aiJx0GhAgJ6ztyDcReSVG"/>
+        <rdfs:label>InStock</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- urn:webprotege:ontology:ff9165d0-6fa0-49b2-8ad8-c87786769813#Makeable -->
+
+    <owl:Class rdf:about="urn:webprotege:ontology:ff9165d0-6fa0-49b2-8ad8-c87786769813#Makeable">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
+                        <owl:allValuesFrom rdf:resource="urn:webprotege:ontology:ff9165d0-6fa0-49b2-8ad8-c87786769813#InStock"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVqXDRBB6KZ3p2KaXdSD2G"/>
+                        <owl:allValuesFrom rdf:resource="urn:webprotege:ontology:ff9165d0-6fa0-49b2-8ad8-c87786769813#InStock"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>Makeable</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
