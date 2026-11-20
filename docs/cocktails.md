@@ -1,54 +1,19 @@
 # Cocktail recipes we follow
 
-One row per cocktail. The recipe in the row is the one the knowledge base uses, and the source column says where it comes from.
+The rules for which cocktails and recipes the knowledge base uses, and why a recipe follows one source over another.
 
 ## Rules
 
 - A cocktail has one or more equal parts. A single-part cocktail counts.
 - An accent is a dash, teaspoon, cube, rinse or top, never a measured fraction of a part.
 - A cocktail qualifies if at least one named source gives it in this form. That source is the one recorded here.
-- Garnishes are harmonized: orange slice, peel, twist and zest are all "orange garnish"; the same for lemon.
-
-## Status values
-
-- **in**: agreed by the group.
-- **candidate**: proposed, not agreed.
-
-## Checked values
-
-- **yes**: read directly from the source.
-- **secondary**: the source is quoted by another site; the original was not read.
-- **no**: not checked yet.
+- Garnishes are harmonized: orange slice, peel, twist and zest are all "orange garnish"; the same for lemon. Every garnish name ends in "garnish" (olive garnish, cherry garnish), as in the ontology.
 
 ## Recipes
 
-| Cocktail | Parts | Accents | Garnish | Glass | Method | Source | Checked | Status |
-|---|---|---|---|---|---|---|---|---|
-| Negroni | gin, Campari, sweet vermouth | | orange garnish | old fashioned glass | stirred | IBA; Cocktail Codex p. 89 | yes | in |
-| Kingston Negroni | Jamaican rum, Campari, sweet vermouth | | orange garnish | old fashioned glass | stirred | Death & Co (original) | secondary | in |
-| Old Pal | Canadian whisky, Campari, dry vermouth | | lemon garnish | cocktail glass | stirred | MacElhone, ABC of Mixing Cocktails, 1930 | secondary | in |
-| Milano-Torino | Campari, sweet vermouth | | orange garnish | old fashioned glass | built | Campari Academy | yes | in |
-| Americano | Campari, sweet vermouth | soda water (splash) | orange garnish, lemon garnish | old fashioned glass | built | IBA | yes | in |
-| Negroni Sbagliato | Campari, sweet vermouth | prosecco (top) | orange garnish | old fashioned glass | built | Campari Academy | yes | in |
-| Last Word | gin, green Chartreuse, maraschino, lime juice | | | cocktail glass | shaken | IBA | yes | in |
-| Final Ward | rye whiskey, green Chartreuse, maraschino, lemon juice | | | cocktail glass | shaken | Bar Vademecum | secondary | in |
-| Paper Plane | bourbon, Aperol, Amaro Nonino, lemon juice | | | cocktail glass | shaken | IBA | yes | in |
-| Naked and Famous | mezcal, yellow Chartreuse, Aperol, lime juice | | | cocktail glass | shaken | IBA | yes | in |
-| Corpse Reviver No. 2 | gin, Lillet Blanc, Cointreau, lemon juice | absinthe (dash) | orange garnish | cocktail glass | shaken | IBA | yes | in |
-| Bijou | gin, green Chartreuse, sweet vermouth | orange bitters (dash) | cherry | cocktail glass | stirred | Harry Johnson, 1900 | secondary | in |
-| 50/50 Martini | gin, dry vermouth | | olive | coupe | stirred | Difford's Guide | yes | in |
-| Hanky Panky | gin, sweet vermouth | Fernet-Branca (dashes) | orange garnish | cocktail glass | shaken | Savoy Cocktail Book, 1930 | secondary | in |
-| Mezcal Negroni | mezcal, Campari, sweet vermouth | | orange garnish | old fashioned glass | stirred | Difford's Guide | yes | in |
-| Contessa | gin, Aperol, dry vermouth | | orange garnish | old fashioned glass | stirred | Difford's Guide | yes | in |
-| La Condesa | mezcal, calvados, sweet vermouth | | cherry | old fashioned glass | stirred | Difford's Guide | yes | in |
-| Blood and Sand | Scotch, sweet vermouth, cherry liqueur, orange juice | | orange garnish | cocktail glass | shaken | Savoy Cocktail Book, 1930 | secondary | in |
-| Angel Face | gin, apricot brandy, calvados | | | cocktail glass | shaken | IBA | yes | in |
-| Alexander | cognac, crème de cacao, cream | | nutmeg | cocktail glass | shaken | IBA | yes | in |
-| Grasshopper | crème de menthe, crème de cacao, cream | | | cocktail glass | shaken | IBA | yes | in |
-| Mimosa | orange juice, prosecco | | orange garnish | flute | built | IBA | yes | in |
-| Carajillo | Licor 43, espresso | | | to be found | to be found | to be found | no | in |
-| Old-Fashioned | bourbon | sugar (cube), Angostura bitters (dashes) | lemon garnish, orange garnish | old fashioned glass | built | Cocktail Codex, classic recipe | yes | in |
-| Sazerac | cognac | absinthe (rinse), sugar (cube), Peychaud's bitters (dashes) | lemon garnish | old fashioned glass | stirred | IBA | yes | in |
+The recipes are in [`data/recipes.csv`](../data/recipes.csv), one row per cocktail.
+Parts, accents and garnishes are comma-separated inside a cell; an accent keeps its amount in brackets, such as `soda water (splash)`. An empty cell means none, except in the source column, where it means not yet found. 
+The full term list, [`data/terms.csv`](../data/terms.csv).
 
 ## Notes on individual recipes
 
@@ -63,6 +28,7 @@ One row per cocktail. The recipe in the row is the one the knowledge base uses, 
 - **Old Pal:** the Cocktail Codex (p. 90) gives 1½ oz rye, ¾ oz dry vermouth and ¾ oz Campari, which is not equal parts. The 1930 recipe is equal thirds and names Canadian whisky, not rye.
 - **Old-Fashioned:** the Cocktail Codex classic recipe is followed: a sugar cube, two dashes of Angostura bitters and 2 oz bourbon. IBA allows bourbon or rye, adds dashes of water and garnishes with orange and a cherry. The Codex's own improved version uses a teaspoon of Demerara syrup and two bitters.
 - **Sazerac:** the Cocktail Codex (p. 33) splits the base into 1½ oz rye and ½ oz cognac, which is two unequal parts. IBA uses cognac alone. In both, the lemon garnish is expressed over the drink and discarded.
+- **Carajillo:** shaken and served in an old fashioned glass, as in the ontology. No source is recorded yet.
 - **Negroni:** the Cocktail Codex (p. 89) describes it as an equal-parts combination and serves it over one large ice cube.
 
 ## Sources
