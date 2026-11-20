@@ -56,6 +56,14 @@
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
         <rdfs:domain rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
         <rdfs:range rdf:resource="http://webprotege.stanford.edu/R9x1dlwTBAfcrnFHTkdpmu"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R7tjI5bCpZf1vMiheXxzUOm"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+        </owl:propertyChainAxiom>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RVns0Av8a7rWCstTOuQL8J"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+        </owl:propertyChainAxiom>
         <rdfs:label>contains</rdfs:label>
     </owl:ObjectProperty>
     
@@ -66,6 +74,7 @@
     <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:range rdf:resource="http://webprotege.stanford.edu/R9x1dlwTBAfcrnFHTkdpmu"/>
         <rdfs:label>madeFrom</rdfs:label>
     </owl:ObjectProperty>
     
@@ -76,6 +85,8 @@
     <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/RDhYr0NUFU8SY63IGczUsp8">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:range rdf:resource="http://webprotege.stanford.edu/RCFtwrjW2aebv8aXC5ORQCp"/>
         <rdfs:label>preparedBy</rdfs:label>
     </owl:ObjectProperty>
     
@@ -86,6 +97,8 @@
     <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/RDrqOAQ3nMk39IkwBV70ja0">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:range rdf:resource="http://webprotege.stanford.edu/RXfRIhRXFg9DFLdlD9VxZ2"/>
         <rdfs:label>servedIn</rdfs:label>
     </owl:ObjectProperty>
     
