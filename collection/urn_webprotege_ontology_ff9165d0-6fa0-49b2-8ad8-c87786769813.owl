@@ -3615,16 +3615,6 @@
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
         <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/OWLClass_2843f1d8_74e1_40ec_94d8_c5267d38553a"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/OWLClass_34d981a7_38f8_4b84_a028_bb639b86f9ad"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/OWLClass_4d8d2c6d_6c62_49c3_b039_2592bf99d23c"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/OWLClass_789fdbd7_48e5_4f2e_9ac4_dd98d0af9a53"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/OWLClass_7a140234_6fd5_4524_8d40_2335ef244b1c"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/OWLClass_88ceb681_5e79_46e1_9bd4_d1fcab642339"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/OWLClass_a005f2ee_af4d_4e23_90e1_ec2abd24139c"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/OWLClass_aa22a92c_d204_409e_a53c_98f2bbf75809"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/OWLClass_ee8a012b_64ee_4895_b3d7_e0e15911f573"/>
             <rdf:Description rdf:about="http://webprotege.stanford.edu/R4KrSbeH2ixuoJDDxBDr4p"/>
             <rdf:Description rdf:about="http://webprotege.stanford.edu/R75KJsWZ1OWSb2WpxfePh5q"/>
             <rdf:Description rdf:about="http://webprotege.stanford.edu/R77eLfaXSDml6CGTLhcfzSH"/>
