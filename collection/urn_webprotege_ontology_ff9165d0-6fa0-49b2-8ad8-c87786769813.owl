@@ -2051,6 +2051,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RDAgYDNDaOHqmsqmB5U3h3l">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCc1faIw9Ixw2QySSUHruw0"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCejFN4TklD6zqUgXZSUzVS"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/OWLClass_f7cbf357_6e67_4b6f_810e_1dfb6ad4dc08"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>CremeDeMenthe</rdfs:label>
     </owl:Class>
     
