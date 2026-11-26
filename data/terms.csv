@@ -37,8 +37,8 @@ Ingredients,cherry liqueur
 Ingredients,cognac
 Ingredients,Cointreau
 Ingredients,cream
-Ingredients,cr√®me de cacao
-Ingredients,cr√®me de menthe
+Ingredients,crème de cacao
+Ingredients,crème de menthe
 Ingredients,dry vermouth
 Ingredients,espresso
 Ingredients,Fernet-Branca
@@ -63,7 +63,7 @@ Ingredients,sweet vermouth
 Ingredients,yellow Chartreuse
 Garnishes,cherry garnish
 Garnishes,lemon garnish
-Garnishes,nutmeg
+Garnishes,nutmeg garnish
 Garnishes,olive garnish
 Garnishes,orange garnish
 Glasses,cocktail glass
@@ -102,7 +102,6 @@ General terms,grain
 General terms,allergen
 General terms,dairy
 General terms,bar
-General terms,bottle
 General terms,aromatised wine
 General terms,bitter liqueur
 General terms,brandy
@@ -114,6 +113,8 @@ General terms,apple
 General terms,coffee
 General terms,milk
 General terms,herbs
+General terms,in stock
+General terms,makeable
 Relations,has part
 Relations,has accent
 Relations,has garnish
@@ -122,4 +123,3 @@ Relations,contains
 Relations,served in
 Relations,prepared by
 Relations,has component
-Relations,has in stock
