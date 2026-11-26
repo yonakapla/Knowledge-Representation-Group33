@@ -21,6 +21,15 @@
     
 
 
+    <!-- http://webprotege.stanford.edu/OWLObjectProperty_3b38774e_0ab9_4594_9a26_5c530e6fdac7 -->
+
+    <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/OWLObjectProperty_3b38774e_0ab9_4594_9a26_5c530e6fdac7">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:label>requiresTool</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
     <!-- http://webprotege.stanford.edu/R7tjI5bCpZf1vMiheXxzUOm -->
 
     <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/R7tjI5bCpZf1vMiheXxzUOm">
@@ -144,10 +153,72 @@
     
 
 
+    <!-- http://webprotege.stanford.edu/OWLClass_04102244_0f6e_4fc2_8f7d_b89cba39ae5c -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_04102244_0f6e_4fc2_8f7d_b89cba39ae5c">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RDhYr0NUFU8SY63IGczUsp8"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R9F08mTv9DfOLApPJyt01Ue"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>ShakenCocktail</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_2129464d_8d95_4189_8482_7a714b721ee4 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_2129464d_8d95_4189_8482_7a714b721ee4">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RDhYr0NUFU8SY63IGczUsp8"/>
+                        <owl:someValuesFrom>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/OWLObjectProperty_3b38774e_0ab9_4594_9a26_5c530e6fdac7"/>
+                                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/OWLClass_db9f4a2e_84e5_4eff_86d7_dc476fb14d4a"/>
+                            </owl:Restriction>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>NeedsShakerCocktail</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://webprotege.stanford.edu/OWLClass_245ef423_3e30_49b8_95ac_f4226f976984 -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_245ef423_3e30_49b8_95ac_f4226f976984">
         <rdfs:label>Stem</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_8259708b_cf30_49f0_ab07_4bd4def3cce2 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_8259708b_cf30_49f0_ab07_4bd4def3cce2">
+        <rdfs:label>Tool</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_db9f4a2e_84e5_4eff_86d7_dc476fb14d4a -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_db9f4a2e_84e5_4eff_86d7_dc476fb14d4a">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_8259708b_cf30_49f0_ab07_4bd4def3cce2"/>
+        <rdfs:label>Shaker</rdfs:label>
     </owl:Class>
     
 
@@ -1346,6 +1417,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R9F08mTv9DfOLApPJyt01Ue">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCFtwrjW2aebv8aXC5ORQCp"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/OWLObjectProperty_3b38774e_0ab9_4594_9a26_5c530e6fdac7"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/OWLClass_db9f4a2e_84e5_4eff_86d7_dc476fb14d4a"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Shaken</rdfs:label>
     </owl:Class>
     
