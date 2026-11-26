@@ -144,6 +144,14 @@
     
 
 
+    <!-- http://webprotege.stanford.edu/OWLClass_245ef423_3e30_49b8_95ac_f4226f976984 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_245ef423_3e30_49b8_95ac_f4226f976984">
+        <rdfs:label>Stem</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://webprotege.stanford.edu/OWLClass_f7cbf357_6e67_4b6f_810e_1dfb6ad4dc08 -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_f7cbf357_6e67_4b6f_810e_1dfb6ad4dc08">
@@ -502,6 +510,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R7RhNBw3URJ6T1sgWfLcNwk">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RXfRIhRXFg9DFLdlD9VxZ2"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RIJwaA30F3IK0lzpJfXBun"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/OWLClass_245ef423_3e30_49b8_95ac_f4226f976984"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>CocktailGlass</rdfs:label>
     </owl:Class>
     
@@ -813,6 +827,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R83zJt8zg0xGsMG3vpUa6t3">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RXfRIhRXFg9DFLdlD9VxZ2"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RIJwaA30F3IK0lzpJfXBun"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/OWLClass_245ef423_3e30_49b8_95ac_f4226f976984"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Coupe</rdfs:label>
     </owl:Class>
     
@@ -895,6 +915,12 @@
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R8AhGTy4EXajrjHFGnlMpEd">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RXfRIhRXFg9DFLdlD9VxZ2"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RIJwaA30F3IK0lzpJfXBun"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/OWLClass_245ef423_3e30_49b8_95ac_f4226f976984"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label>Flute</rdfs:label>
     </owl:Class>
     
@@ -1676,6 +1702,17 @@
     <!-- http://webprotege.stanford.edu/RBLVGXLh2q638pbydwNHnWa -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RBLVGXLh2q638pbydwNHnWa">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RXfRIhRXFg9DFLdlD9VxZ2"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RIJwaA30F3IK0lzpJfXBun"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/OWLClass_245ef423_3e30_49b8_95ac_f4226f976984"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RXfRIhRXFg9DFLdlD9VxZ2"/>
         <rdfs:label>StemmedGlass</rdfs:label>
     </owl:Class>
