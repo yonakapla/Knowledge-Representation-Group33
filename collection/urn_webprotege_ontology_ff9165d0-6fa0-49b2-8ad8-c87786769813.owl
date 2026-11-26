@@ -144,6 +144,15 @@
     
 
 
+    <!-- http://webprotege.stanford.edu/OWLClass_f7cbf357_6e67_4b6f_810e_1dfb6ad4dc08 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_f7cbf357_6e67_4b6f_810e_1dfb6ad4dc08">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCyip7BNgStb9b4BfBuljyR"/>
+        <rdfs:label>Mint</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://webprotege.stanford.edu/R0cmeavdQjpL0uXYUdx2Lm -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R0cmeavdQjpL0uXYUdx2Lm">
@@ -2324,7 +2333,7 @@
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RDhYr0NUFU8SY63IGczUsp8"/>
-                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R9F08mTv9DfOLApPJyt01Ue"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RCx9ZwHk5hU0u17wf50NuD0"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
