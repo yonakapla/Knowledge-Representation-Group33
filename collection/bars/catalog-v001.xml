@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri id="main ontology" name="urn:webprotege:ontology:ff9165d0-6fa0-49b2-8ad8-c87786769813" uri="../urn_webprotege_ontology_ff9165d0-6fa0-49b2-8ad8-c87786769813.owl"/>
+    <uri id="bar of CQ 9" name="urn:cocktails:bar-q9" uri="bar-q9.owl"/>
+    <uri id="bar of CQ 11" name="urn:cocktails:bar-q11" uri="bar-q11.owl"/>
+</catalog>

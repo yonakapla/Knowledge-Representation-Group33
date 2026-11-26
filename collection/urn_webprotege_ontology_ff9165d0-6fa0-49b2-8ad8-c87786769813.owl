@@ -206,10 +206,257 @@
     
 
 
+    <!-- http://webprotege.stanford.edu/OWLClass_2843f1d8_74e1_40ec_94d8_c5267d38553a -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_2843f1d8_74e1_40ec_94d8_c5267d38553a">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RBG8bH9CpOpkTtTisq4c7yy"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RDMqjFBTOMax3raSP4hu5Jg"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVqXDRBB6KZ3p2KaXdSD2G"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R8aiJx0GhAgJ6ztyDcReSVG"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
+                        <owl:allValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RBG8bH9CpOpkTtTisq4c7yy"/>
+                                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RDMqjFBTOMax3raSP4hu5Jg"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:allValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>MilanoTorinoVariant</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_34d981a7_38f8_4b84_a028_bb639b86f9ad -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_34d981a7_38f8_4b84_a028_bb639b86f9ad">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7tjI5bCpZf1vMiheXxzUOm"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RDMqjFBTOMax3raSP4hu5Jg"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>CampariCocktail</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RDrqOAQ3nMk39IkwBV70ja0"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/OWLClass_cbd3a676_9714_4600_b98b_0beacf0d131e"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>StemmedGlassCocktail</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_4d8d2c6d_6c62_49c3_b039_2592bf99d23c -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_4d8d2c6d_6c62_49c3_b039_2592bf99d23c">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCZYGjvLQVxbpdHlngogFj4"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RDemUbsjotHEIv3hocsPEqg"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>CitrusCocktail</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_789fdbd7_48e5_4f2e_9ac4_dd98d0af9a53 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_789fdbd7_48e5_4f2e_9ac4_dd98d0af9a53">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
+                        <owl:allValuesFrom>
+                            <owl:Class>
+                                <owl:complementOf rdf:resource="http://webprotege.stanford.edu/RDtbIWlXFs1nT5zYL2gZCtK"/>
+                            </owl:Class>
+                        </owl:allValuesFrom>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVqXDRBB6KZ3p2KaXdSD2G"/>
+                        <owl:allValuesFrom>
+                            <owl:Class>
+                                <owl:complementOf rdf:resource="http://webprotege.stanford.edu/RDtbIWlXFs1nT5zYL2gZCtK"/>
+                            </owl:Class>
+                        </owl:allValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>SpiritFreeCocktail</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_7a140234_6fd5_4524_8d40_2335ef244b1c -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_7a140234_6fd5_4524_8d40_2335ef244b1c">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RDhYr0NUFU8SY63IGczUsp8"/>
+                        <owl:allValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RCx9ZwHk5hU0u17wf50NuD0"/>
+                                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RDt5vWH4zRd1WUzTUlKpMa2"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:allValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>NoShakerCocktail</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://webprotege.stanford.edu/OWLClass_8259708b_cf30_49f0_ab07_4bd4def3cce2 -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_8259708b_cf30_49f0_ab07_4bd4def3cce2">
         <rdfs:label>Tool</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_88ceb681_5e79_46e1_9bd4_d1fcab642339 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_88ceb681_5e79_46e1_9bd4_d1fcab642339">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RDtbIWlXFs1nT5zYL2gZCtK"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>SpiritCocktail</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_a005f2ee_af4d_4e23_90e1_ec2abd24139c -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_a005f2ee_af4d_4e23_90e1_ec2abd24139c">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RDrPR5qDB1hq63n9SWUYbeV"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>CitrusJuiceCocktail</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_aa22a92c_d204_409e_a53c_98f2bbf75809 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_aa22a92c_d204_409e_a53c_98f2bbf75809">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://webprotege.stanford.edu/R7n4BEL7XXfvvPVV8b4ePbR"/>
+                                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RBG8bH9CpOpkTtTisq4c7yy"/>
+                                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RDMqjFBTOMax3raSP4hu5Jg"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:onClass>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>SharesTwoPartsWithNegroni</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_cbd3a676_9714_4600_b98b_0beacf0d131e -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_cbd3a676_9714_4600_b98b_0beacf0d131e">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RXfRIhRXFg9DFLdlD9VxZ2"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RIJwaA30F3IK0lzpJfXBun"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/OWLClass_245ef423_3e30_49b8_95ac_f4226f976984"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RXfRIhRXFg9DFLdlD9VxZ2"/>
+        <rdfs:label>StemmedGlass</rdfs:label>
     </owl:Class>
     
 
@@ -219,6 +466,26 @@
     <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_db9f4a2e_84e5_4eff_86d7_dc476fb14d4a">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_8259708b_cf30_49f0_ab07_4bd4def3cce2"/>
         <rdfs:label>Shaker</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/OWLClass_ee8a012b_64ee_4895_b3d7_e0e15911f573 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/OWLClass_ee8a012b_64ee_4895_b3d7_e0e15911f573">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RCZYGjvLQVxbpdHlngogFj4"/>
+                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RCzUoAbZNTL9YBAVPz7U7xE"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>DairyCocktail</rdfs:label>
     </owl:Class>
     
 
@@ -1779,19 +2046,8 @@
     <!-- http://webprotege.stanford.edu/RBLVGXLh2q638pbydwNHnWa -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RBLVGXLh2q638pbydwNHnWa">
-        <owl:equivalentClass>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RXfRIhRXFg9DFLdlD9VxZ2"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RIJwaA30F3IK0lzpJfXBun"/>
-                        <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/OWLClass_245ef423_3e30_49b8_95ac_f4226f976984"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </owl:equivalentClass>
-        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RXfRIhRXFg9DFLdlD9VxZ2"/>
-        <rdfs:label>StemmedGlass</rdfs:label>
+        <rdfs:label>DEPRECATED StemmedGlass</rdfs:label>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
     
 
@@ -3359,17 +3615,32 @@
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
         <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/R6tzdAXEOp8K2rQ6Tnfq35"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/R8VlRrVjXRGuh7sADpAOx1o"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/R94fFX0w0pnxIWwj6veSi1d"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/RBL9xGCHJWNyFt1PPeqarB1"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/RBMsEOPWrQ5Nk2YgQt9colS"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/RBhuulYzu4SxkPIg8I48jc"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/RCc1faIw9Ixw2QySSUHruw0"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/RDtbIWlXFs1nT5zYL2gZCtK"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/RECcNQf2suOoOOsgAwpIYi"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/RRFaM2AIotEaA14igYK3TC"/>
-            <rdf:Description rdf:about="http://webprotege.stanford.edu/RUt9AWoUCUG97FDSaTfzNk"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R4KrSbeH2ixuoJDDxBDr4p"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R75KJsWZ1OWSb2WpxfePh5q"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R77eLfaXSDml6CGTLhcfzSH"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R7Ir6QKpnl3999j7KRPE4p8"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R7jbVaPg14supAAWDHVmsB4"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R833f7wGhdFRuaVrCBqzk23"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R865pDxtrgO7dTIbxBErHpM"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R8B8dcNzoCVQNqI2VldFUBl"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R8CtTSfQYPwbgBNDcXwOKBD"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R8Le5RcSw8PQ8zvIBwTZ3Bw"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R8jDEEyA917ZsqjvV8ZPzAa"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R8qquuhMsYPJs9L4AfF7X2"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R9ZLgSZVVhlkNgjWrEoRCXR"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R9Zf4vL2yMZaS3qBU6DkUOm"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RBiThLJIAk3zZEqXa7efqFc"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RDJaCmAKUWviwX3UkN01gRG"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RDgLryuF2Ij0Ikpt0cWG9qc"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RDpgESnDcZBz8d5gZHKjE04"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RDxWRJ4BDwLHOsDDrAWKgvq"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RFKkbEK3e9ZYwM6Xrakzxz"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RFpQoqF6EWcFgeSph95yAd"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/ROv5okU8v3vEeWKhO6nO4g"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RbNnf814fx6BIF1bcKZ187"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RmsM3lDJBiqkFuxVtK0rwG"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/Rsnk7IxQH2q9LkS9WDX54Y"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RwjWL6hFUrGt0imtBkSiWX"/>
         </owl:members>
     </rdf:Description>
     <rdf:Description>
@@ -3400,6 +3671,21 @@
             <rdf:Description rdf:about="http://webprotege.stanford.edu/R9F08mTv9DfOLApPJyt01Ue"/>
             <rdf:Description rdf:about="http://webprotege.stanford.edu/RCx9ZwHk5hU0u17wf50NuD0"/>
             <rdf:Description rdf:about="http://webprotege.stanford.edu/RDt5vWH4zRd1WUzTUlKpMa2"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R6tzdAXEOp8K2rQ6Tnfq35"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R8VlRrVjXRGuh7sADpAOx1o"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/R94fFX0w0pnxIWwj6veSi1d"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RBL9xGCHJWNyFt1PPeqarB1"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RBMsEOPWrQ5Nk2YgQt9colS"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RBhuulYzu4SxkPIg8I48jc"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RCc1faIw9Ixw2QySSUHruw0"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RDtbIWlXFs1nT5zYL2gZCtK"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RRFaM2AIotEaA14igYK3TC"/>
+            <rdf:Description rdf:about="http://webprotege.stanford.edu/RUt9AWoUCUG97FDSaTfzNk"/>
         </owl:members>
     </rdf:Description>
 </rdf:RDF>

@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="urn:cocktails:bar-q11#"
+     xml:base="urn:cocktails:bar-q11"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="urn:cocktails:bar-q11">
+        <owl:imports rdf:resource="urn:cocktails:bar-q9"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBkR2U7WdCBDMvoUYvbcHcr -->
+
+    <rdf:Description rdf:about="http://webprotege.stanford.edu/RBkR2U7WdCBDMvoUYvbcHcr">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RECcNQf2suOoOOsgAwpIYi"/>
+    </rdf:Description>
+</rdf:RDF>
