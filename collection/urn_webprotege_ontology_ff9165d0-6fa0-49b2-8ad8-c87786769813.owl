@@ -144,39 +144,6 @@
     
 
 
-    <!-- http://webprotege.stanford.edu/RECcNQf2suOoOOsgAwpIYi -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/RECcNQf2suOoOOsgAwpIYi">
-        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8aiJx0GhAgJ6ztyDcReSVG"/>
-        <rdfs:label>InStock</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/RIP9K2zzSxxnF1eKUpTXYg -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/RIP9K2zzSxxnF1eKUpTXYg">
-        <owl:equivalentClass>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
-                        <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/RECcNQf2suOoOOsgAwpIYi"/>
-                    </owl:Restriction>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVqXDRBB6KZ3p2KaXdSD2G"/>
-                        <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/RECcNQf2suOoOOsgAwpIYi"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </owl:equivalentClass>
-        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
-        <rdfs:label>Makeable</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- http://webprotege.stanford.edu/R0cmeavdQjpL0uXYUdx2Lm -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R0cmeavdQjpL0uXYUdx2Lm">
@@ -2548,6 +2515,15 @@
     
 
 
+    <!-- http://webprotege.stanford.edu/RECcNQf2suOoOOsgAwpIYi -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RECcNQf2suOoOOsgAwpIYi">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8aiJx0GhAgJ6ztyDcReSVG"/>
+        <rdfs:label>InStock</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://webprotege.stanford.edu/REfkOz2DWu3KPuIFS82sXv -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/REfkOz2DWu3KPuIFS82sXv">
@@ -2697,6 +2673,30 @@
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:label>OldPal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RIP9K2zzSxxnF1eKUpTXYg -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RIP9K2zzSxxnF1eKUpTXYg">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R7xN0AgluJpd3ZaTdnSWcVs"/>
+                        <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/RECcNQf2suOoOOsgAwpIYi"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RVqXDRBB6KZ3p2KaXdSD2G"/>
+                        <owl:allValuesFrom rdf:resource="http://webprotege.stanford.edu/RECcNQf2suOoOOsgAwpIYi"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RyAJ53CLS2zg7sfaAA7tRP"/>
+        <rdfs:label>Makeable</rdfs:label>
     </owl:Class>
     
 
