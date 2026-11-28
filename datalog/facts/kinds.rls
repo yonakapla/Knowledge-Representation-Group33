@@ -1,0 +1,6 @@
+is_a(milk, dairy) .
+is_a(olive, fruit) .
+is_a(apple, fruit) .
+is_a(orange, citrus) .
+is_a(lemon, citrus) .
+is_a(citrus, fruit) .
