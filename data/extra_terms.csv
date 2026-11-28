@@ -1,0 +1,51 @@
+term,type
+cocktail,term
+ingredient,term
+part,term
+accent,term
+garnish,term
+glass,term
+stemmed glass,term
+stem,term
+method,term
+spirit,term
+liqueur,term
+bitters,term
+vermouth,term
+fortified wine,term
+wine,term
+whiskey,term
+sweetener,term
+mixer,term
+juice,term
+citrus,term
+fruit,term
+orange,term
+lemon,term
+lime,term
+grape,term
+grain,term
+allergen,term
+dairy,term
+bar,term
+aromatised wine,term
+bitter liqueur,term
+brandy,term
+rum,term
+sparkling wine,term
+agave,term
+sugarcane,term
+apple,term
+coffee,term
+milk,term
+herbs,term
+in stock,term
+makeable,term
+has part,relation
+has accent,relation
+has garnish,relation
+made from,relation
+contains,relation
+served in,relation
+prepared by,relation
+has component,relation
