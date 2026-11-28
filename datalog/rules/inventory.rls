@@ -1,0 +1,8 @@
+held(?I) :- in_stock(?I) .
+held(?I) :- can_make(?C), has_ingredient(?C, ?I) .
+available(?I) :- held(?I) .
+available(?K) :- held(?I), kind_of(?I, ?K) .
+
+lacks(?C, ?I) :- has_ingredient(?C, ?I), ~available(?I) .
+incomplete(?C) :- lacks(?C, ?I) .
+makeable(?C) :- cocktail(?C), ~incomplete(?C) .

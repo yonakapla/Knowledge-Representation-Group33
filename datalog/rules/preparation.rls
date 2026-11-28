@@ -1,0 +1,6 @@
+stemmed(?G) :- has_component(?G, stem) .
+stemmed_cocktail(?C) :- served_in(?C, ?G), stemmed(?G) .
+
+needs_tool(?C, ?T) :- prepared_by(?C, ?M), requires_tool(?M, ?T) .
+needs_shaker(?C) :- needs_tool(?C, shaker) .
+no_shaker(?C) :- cocktail(?C), ~needs_shaker(?C) .

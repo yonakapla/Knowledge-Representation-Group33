@@ -1,0 +1,5 @@
+also_makeable(?C) :- makeable(?C), ~can_make(?C) .
+bijou_shopping(?I) :- lacks(bijou, ?I) .
+@export makeable :- csv {} .
+@export also_makeable :- csv {} .
+@export bijou_shopping :- csv {} .
