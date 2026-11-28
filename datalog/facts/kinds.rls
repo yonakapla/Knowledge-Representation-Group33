@@ -4,3 +4,7 @@ is_a(apple, fruit) .
 is_a(orange, citrus) .
 is_a(lemon, citrus) .
 is_a(citrus, fruit) .
+is_a(gin, spirit) .
+is_a(sweet_vermouth, vermouth) .
+is_a(vermouth, aromatised_wine) .
+is_a(campari, bitter_liqueur) .
