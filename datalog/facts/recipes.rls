@@ -1,0 +1,8 @@
+cocktail(negroni) .
+has_part(negroni, gin) .
+has_part(negroni, campari) .
+has_part(negroni, sweet_vermouth) .
+has_garnish(negroni, orange_garnish) .
+served_in(negroni, old_fashioned_glass) .
+prepared_by(negroni, stirred) .
+
