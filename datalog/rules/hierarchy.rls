@@ -1,0 +1,9 @@
+% defines both class and roles hierarchy
+kind_of(?X, ?Y) :- is_a(?X, ?Y) .
+kind_of(?X, ?Z) :- is_a(?X, ?Y), kind_of(?Y, ?Z) .
+
+has_ingredient(?C, ?I) :- has_part(?C, ?I) .
+has_ingredient(?C, ?I) :- has_accent(?C, ?I) .
+
+ingredient_kind(?C, ?I) :- has_ingredient(?C, ?I) .
+ingredient_kind(?C, ?K) :- has_ingredient(?C, ?I), kind_of(?I, ?K) .
