@@ -1,4 +1,55 @@
+% not a recipe, nor a kind
 allergen(citrus) .
 made_from(campari, herbs) .
 made_from(campari, orange) .
 requires_tool(shaken, shaker) .
+has_component(cocktail_glass, stem) .
+has_component(coupe, stem) .
+has_component(flute, stem) .
+made_from(absinthe, herbs) .
+made_from(amaro_nonino, herbs) .
+made_from(angostura_bitters, herbs) .
+made_from(aperol, herbs) .
+made_from(aperol, orange) .
+made_from(bourbon, corn) .
+made_from(calvados, apple) .
+
+made_from(cherry_garnish, cherry) .
+made_from(cherry_liqueur, cherry) .
+made_from(citrus_juice, citrus) .
+made_from(cognac, grape) .
+made_from(cointreau, orange) .
+made_from(cream, milk) .
+made_from(creme_de_cacao, cacao) .
+made_from(creme_de_menthe, mint) .
+made_from(dry_vermouth, grape) .
+made_from(espresso, coffee_bean) .
+made_from(fernet_branca, herbs) .
+made_from(gin, grain) .
+made_from(green_chartreuse, herbs) .
+made_from(jamaican_rum, sugarcane) .
+made_from(lemon_garnish, lemon) .
+made_from(licor_43, herbs) .
+made_from(lillet_blanc, grape) .
+made_from(lime_garnish, lime) .
+made_from(maraschino, cherry) .
+made_from(mezcal, agave) .
+made_from(nutmeg_garnish, nutmeg) .
+made_from(olive_garnish, olive) .
+made_from(orange_bitters, herbs) .
+made_from(orange_bitters, orange) .
+made_from(orange_garnish, orange) .
+made_from(peychauds_bitters, herbs) .
+made_from(prosecco, grape) .
+made_from(rum, sugarcane) .
+made_from(rye_whiskey, rye) .
+made_from(sugar, sugarcane) .
+made_from(sweet_vermouth, grape) .
+made_from(whisky, grain) .
+made_from(yellow_chartreuse, herbs) .
+requires_tool(shaken, shaker) .
+
+allergen(dairy) .
+allergen(egg) .
+allergen(soy) .
+
