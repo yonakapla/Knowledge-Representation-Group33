@@ -7,3 +7,5 @@ has_ingredient(?C, ?I) :- has_accent(?C, ?I) .
 
 ingredient_kind(?C, ?I) :- has_ingredient(?C, ?I) .
 ingredient_kind(?C, ?K) :- has_ingredient(?C, ?I), kind_of(?I, ?K) .
+
+spirit_free(?C) :- cocktail(?C), ~ingredient_kind(?C, spirit) .
