@@ -47,7 +47,6 @@ made_from(sugar, sugarcane) .
 made_from(sweet_vermouth, grape) .
 made_from(whisky, grain) .
 made_from(yellow_chartreuse, herbs) .
-requires_tool(shaken, shaker) .
 
 allergen(dairy) .
 allergen(egg) .
