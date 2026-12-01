@@ -1,0 +1,4 @@
+in_stock(gin) .
+in_stock(campari) .
+in_stock(sweet_vermouth) .
+in_stock(soda_water) .

@@ -1,0 +1,8 @@
+shares_two_parts(?A, ?B) :- has_part(?A, ?X), has_part(?B, ?X),
+    has_part(?A, ?Y), has_part(?B, ?Y), ?X != ?Y, ?A != ?B .
+
+extra_part(?B) :- cocktail(?B), has_part(?B, ?X), ~has_part(milano_torino, ?X) .
+missing_part(?B) :- cocktail(?B), has_part(milano_torino, ?X), ~has_part(?B, ?X) .
+same_parts_as_mt(?B) :- cocktail(?B), ~extra_part(?B), ~missing_part(?B) .
+has_some_accent(?B) :- has_accent(?B, ?A) .
+mt_variant(?B) :- same_parts_as_mt(?B), has_some_accent(?B), ?B != milano_torino .

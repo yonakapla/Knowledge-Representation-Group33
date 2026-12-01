@@ -1,0 +1,8 @@
+% asks questions (queries) about class hierarchy
+campari_cocktail(?C) :- has_ingredient(?C, campari) .
+spirit_cocktail(?C) :- has_part(?C, ?I), kind_of(?I, spirit) .
+citrus_juice_cocktail(?C) :- has_part(?C, ?I), kind_of(?I, citrus_juice) .
+@export campari_cocktail :- csv {} .
+@export spirit_free :- csv {} .
+@export spirit_cocktail :- csv {} .
+@export citrus_juice_cocktail :- csv {} .

@@ -1,0 +1,5 @@
+shaken_cocktail(?C) :- prepared_by(?C, shaken) .
+@export shaken_cocktail :- csv {} .
+@export stemmed_cocktail :- csv {} .
+@export needs_shaker :- csv {} .
+@export no_shaker :- csv {} .

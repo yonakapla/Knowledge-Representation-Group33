@@ -1,0 +1,15 @@
+% rules for madeFrom
+made_from_any(?X, ?Y) :- made_from(?X, ?Y) .
+made_from_any(?X, ?Y) :- kind_of(?X, ?K), made_from(?K, ?Y) .
+
+derived_from(?X, ?Y) :- made_from_any(?X, ?Y) .
+derived_from(?X, ?Z) :- made_from_any(?X, ?Y), derived_from(?Y, ?Z) .
+derived_from(?X, ?K) :- derived_from(?X, ?Y), kind_of(?Y, ?K) .
+
+% Not "contains": Nemo reserves that name for a built-in function (error 101).
+has_material(?C, ?X) :- has_ingredient(?C, ?I), derived_from(?I, ?X) .
+has_material(?C, ?X) :- has_garnish(?C, ?G), derived_from(?G, ?X) .
+
+free_of(?C, ?A) :- cocktail(?C), allergen(?A), ~has_material(?C, ?A) .
+dairy_cocktail(?C) :- has_material(?C, dairy) .
+citrus_cocktail(?C) :- has_material(?C, citrus) .

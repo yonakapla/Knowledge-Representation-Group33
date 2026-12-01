@@ -1,0 +1,207 @@
+cocktail(negroni) .
+has_part(negroni, gin) .
+has_part(negroni, campari) .
+has_part(negroni, sweet_vermouth) .
+has_garnish(negroni, orange_garnish) .
+served_in(negroni, old_fashioned_glass) .
+prepared_by(negroni, stirred) .
+
+
+cocktail(kingston_negroni) .
+has_part(kingston_negroni, jamaican_rum) .
+has_part(kingston_negroni, campari) .
+has_part(kingston_negroni, sweet_vermouth) .
+has_garnish(kingston_negroni, orange_garnish) .
+served_in(kingston_negroni, old_fashioned_glass) .
+prepared_by(kingston_negroni, stirred) .
+
+
+cocktail(old_pal) .
+has_part(old_pal, canadian_whisky) .
+has_part(old_pal, campari) .
+has_part(old_pal, dry_vermouth) .
+has_garnish(old_pal, lemon_garnish) .
+served_in(old_pal, cocktail_glass) .
+prepared_by(old_pal, stirred) .
+
+cocktail(milano_torino) .
+has_part(milano_torino, campari) .
+has_part(milano_torino, sweet_vermouth) .
+has_garnish(milano_torino, orange_garnish) .
+served_in(milano_torino, old_fashioned_glass) .
+prepared_by(milano_torino, built) .
+
+cocktail(americano) .
+has_part(americano, campari) .
+has_part(americano, sweet_vermouth) .
+has_accent(americano, soda_water) .
+has_garnish(americano, orange_garnish) .
+has_garnish(americano, lemon_garnish) .
+served_in(americano, old_fashioned_glass) .
+prepared_by(americano, built) .
+
+
+
+cocktail(negroni_sbagliato) .
+has_part(negroni_sbagliato, campari) .
+has_part(negroni_sbagliato, sweet_vermouth) .
+has_accent(negroni_sbagliato, prosecco) .
+has_garnish(negroni_sbagliato, orange_garnish) .
+served_in(negroni_sbagliato, old_fashioned_glass) .
+prepared_by(negroni_sbagliato, built) .
+
+cocktail(last_word) .
+has_part(last_word, gin) .
+has_part(last_word, green_chartreuse) .
+has_part(last_word, maraschino) .
+has_part(last_word, lime_juice) .
+served_in(last_word, cocktail_glass) .
+prepared_by(last_word, shaken) .
+
+cocktail(final_ward) .
+has_part(final_ward, rye_whiskey) .
+has_part(final_ward, green_chartreuse) .
+has_part(final_ward, maraschino) .
+has_part(final_ward, lemon_juice) .
+served_in(final_ward, cocktail_glass) .
+prepared_by(final_ward, shaken) .
+
+cocktail(paper_plane) .
+has_part(paper_plane, bourbon) .
+has_part(paper_plane, aperol) .
+has_part(paper_plane, amaro_nonino) .
+has_part(paper_plane, lemon_juice) .
+served_in(paper_plane, cocktail_glass) .
+prepared_by(paper_plane, shaken) .
+
+cocktail(naked_and_famous) .
+has_part(naked_and_famous, mezcal) .
+has_part(naked_and_famous, yellow_chartreuse) .
+has_part(naked_and_famous, aperol) .
+has_part(naked_and_famous, lime_juice) .
+served_in(naked_and_famous, cocktail_glass) .
+prepared_by(naked_and_famous, shaken) .
+
+cocktail(corpse_reviver_no_2) .
+has_part(corpse_reviver_no_2, gin) .
+has_part(corpse_reviver_no_2, lillet_blanc) .
+has_part(corpse_reviver_no_2, cointreau) .
+has_part(corpse_reviver_no_2, lemon_juice) .
+has_accent(corpse_reviver_no_2, absinthe) .
+has_garnish(corpse_reviver_no_2, orange_garnish) .
+served_in(corpse_reviver_no_2, cocktail_glass) .
+prepared_by(corpse_reviver_no_2, shaken) .
+
+cocktail(bijou) .
+has_part(bijou, gin) .
+has_part(bijou, green_chartreuse) .
+has_part(bijou, sweet_vermouth) .
+has_accent(bijou, orange_bitters) .
+has_garnish(bijou, cherry_garnish) .
+served_in(bijou, cocktail_glass) .
+prepared_by(bijou, stirred) .
+
+cocktail(fifty_fifty_martini) .
+has_part(fifty_fifty_martini, gin) .
+has_part(fifty_fifty_martini, dry_vermouth) .
+has_garnish(fifty_fifty_martini, olive_garnish) .
+served_in(fifty_fifty_martini, coupe) .
+prepared_by(fifty_fifty_martini, stirred) .
+
+cocktail(hanky_panky) .
+has_part(hanky_panky, gin) .
+has_part(hanky_panky, sweet_vermouth) .
+has_accent(hanky_panky, fernet_branca) .
+has_garnish(hanky_panky, orange_garnish) .
+served_in(hanky_panky, cocktail_glass) .
+prepared_by(hanky_panky, stirred) .
+
+cocktail(mezcal_negroni) .
+has_part(mezcal_negroni, mezcal) .
+has_part(mezcal_negroni, campari) .
+has_part(mezcal_negroni, sweet_vermouth) .
+has_garnish(mezcal_negroni, orange_garnish) .
+served_in(mezcal_negroni, old_fashioned_glass) .
+prepared_by(mezcal_negroni, stirred) .
+
+cocktail(contessa) .
+has_part(contessa, gin) .
+has_part(contessa, aperol) .
+has_part(contessa, dry_vermouth) .
+has_garnish(contessa, orange_garnish) .
+served_in(contessa, old_fashioned_glass) .
+prepared_by(contessa, stirred) .
+
+cocktail(la_condesa) .
+has_part(la_condesa, mezcal) .
+has_part(la_condesa, calvados) .
+has_part(la_condesa, sweet_vermouth) .
+has_garnish(la_condesa, cherry_garnish) .
+served_in(la_condesa, old_fashioned_glass) .
+prepared_by(la_condesa, stirred) .
+
+cocktail(blood_and_sand) .
+has_part(blood_and_sand, scotch) .
+has_part(blood_and_sand, sweet_vermouth) .
+has_part(blood_and_sand, cherry_liqueur) .
+has_part(blood_and_sand, orange_juice) .
+has_garnish(blood_and_sand, orange_garnish) .
+served_in(blood_and_sand, cocktail_glass) .
+prepared_by(blood_and_sand, shaken) .
+
+
+
+
+cocktail(angel_face) .
+has_part(angel_face, gin) .
+has_part(angel_face, apricot_brandy) .
+has_part(angel_face, calvados) .
+served_in(angel_face, cocktail_glass) .
+prepared_by(angel_face, shaken) .
+
+cocktail(alexander) .
+has_part(alexander, cognac) .
+has_part(alexander, creme_de_cacao) .
+has_part(alexander, cream) .
+has_garnish(alexander, nutmeg_garnish) .
+served_in(alexander, cocktail_glass) .
+prepared_by(alexander, shaken) .
+
+cocktail(grasshopper) .
+has_part(grasshopper, creme_de_menthe) .
+has_part(grasshopper, creme_de_cacao) .
+has_part(grasshopper, cream) .
+served_in(grasshopper, cocktail_glass) .
+prepared_by(grasshopper, shaken) .
+
+cocktail(mimosa) .
+has_part(mimosa, orange_juice) .
+has_part(mimosa, prosecco) .
+has_garnish(mimosa, orange_garnish) .
+served_in(mimosa, flute) .
+prepared_by(mimosa, built) .
+
+cocktail(carajillo) .
+has_part(carajillo, licor_43) .
+has_part(carajillo, espresso) .
+served_in(carajillo, old_fashioned_glass) .
+prepared_by(carajillo, shaken) .
+
+cocktail(old_fashioned) .
+has_part(old_fashioned, bourbon) .
+has_accent(old_fashioned, sugar) .
+has_accent(old_fashioned, angostura_bitters) .
+has_garnish(old_fashioned, lemon_garnish) .
+has_garnish(old_fashioned, orange_garnish) .
+served_in(old_fashioned, old_fashioned_glass) .
+prepared_by(old_fashioned, built) .
+
+
+cocktail(sazerac) .
+has_part(sazerac, cognac) .
+has_accent(sazerac, absinthe) .
+has_accent(sazerac, sugar) .
+has_accent(sazerac, peychauds_bitters) .
+has_garnish(sazerac, lemon_garnish) .
+served_in(sazerac, old_fashioned_glass) .
+prepared_by(sazerac, stirred) .

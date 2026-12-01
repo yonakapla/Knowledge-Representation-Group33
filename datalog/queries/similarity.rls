@@ -1,0 +1,3 @@
+negroni_like(?B) :- shares_two_parts(negroni, ?B) .
+@export negroni_like :- csv {} .
+@export mt_variant :- csv {} .
