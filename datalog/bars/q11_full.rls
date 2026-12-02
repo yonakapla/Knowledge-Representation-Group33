@@ -1,0 +1,400 @@
+%created using cat datalog/facts/*.rls datalog/rules/*.rls datalog/queries/*.rls datalog/bars/q11.rls > datalog/bars/q11_full.rls
+is_a(milk, dairy) .
+is_a(olive, fruit) .
+is_a(apple, fruit) .
+is_a(orange, citrus) .
+is_a(lemon, citrus) .
+is_a(citrus, fruit) .
+is_a(gin, spirit) .
+is_a(sweet_vermouth, vermouth) .
+is_a(vermouth, aromatised_wine) .
+is_a(campari, bitter_liqueur) .
+is_a(absinthe, spirit) .
+is_a(amaro_nonino, bitter_liqueur) .
+is_a(angostura_bitters, bitters) .
+is_a(aperol, bitter_liqueur) .
+
+is_a(apricot_brandy, liqueur) .
+is_a(barley, grain) .
+is_a(bitter_liqueur, liqueur) .
+is_a(bourbon, whisky) .
+is_a(brandy, spirit) .
+is_a(calvados, brandy) .
+is_a(canadian_whisky, whisky) .
+is_a(cherry, fruit) .
+is_a(cherry_liqueur, liqueur) .
+is_a(citrus_juice, juice) .
+is_a(cognac, brandy) .
+is_a(cointreau, liqueur) .
+is_a(corn, grain) .
+is_a(cream, dairy_product) .
+is_a(creme_de_cacao, liqueur) .
+is_a(creme_de_menthe, liqueur) .
+is_a(dry_vermouth, vermouth) .
+is_a(espresso, coffee) .
+is_a(fernet_branca, bitter_liqueur) .
+is_a(grape, fruit) .
+is_a(grapefruit, citrus) .
+is_a(green_chartreuse, liqueur) .
+is_a(jamaican_rum, rum) .
+is_a(lemon_juice, citrus_juice) .
+is_a(licor_43, liqueur) .
+is_a(lillet_blanc, aromatised_wine) .
+is_a(lime, citrus) .
+is_a(lime_juice, citrus_juice) .
+is_a(maraschino, liqueur) .
+is_a(mezcal, spirit) .
+is_a(mint, herbs) .
+is_a(nutmeg, spice) .
+is_a(orange_bitters, bitters) .
+is_a(orange_juice, citrus_juice) .
+is_a(peychauds_bitters, bitters) .
+is_a(prosecco, sparkling_wine) .
+is_a(rum, spirit) .
+is_a(rye, grain) .
+is_a(rye_whiskey, whisky) .
+is_a(scotch, whisky) .
+is_a(soda_water, mixer) .
+is_a(sugar, sweetener) .
+is_a(wheat, grain) .
+is_a(whisky, spirit) .
+is_a(yellow_chartreuse, liqueur) .
+
+
+% not a recipe, nor a kind
+allergen(citrus) .
+made_from(campari, herbs) .
+made_from(campari, orange) .
+requires_tool(shaken, shaker) .
+has_component(cocktail_glass, stem) .
+has_component(coupe, stem) .
+has_component(flute, stem) .
+made_from(absinthe, herbs) .
+made_from(amaro_nonino, herbs) .
+made_from(angostura_bitters, herbs) .
+made_from(aperol, herbs) .
+made_from(aperol, orange) .
+made_from(bourbon, corn) .
+made_from(calvados, apple) .
+
+made_from(cherry_garnish, cherry) .
+made_from(cherry_liqueur, cherry) .
+made_from(citrus_juice, citrus) .
+made_from(cognac, grape) .
+made_from(cointreau, orange) .
+made_from(cream, milk) .
+made_from(creme_de_cacao, cacao) .
+made_from(creme_de_menthe, mint) .
+made_from(dry_vermouth, grape) .
+made_from(espresso, coffee_bean) .
+made_from(fernet_branca, herbs) .
+made_from(gin, grain) .
+made_from(green_chartreuse, herbs) .
+made_from(jamaican_rum, sugarcane) .
+made_from(lemon_garnish, lemon) .
+made_from(licor_43, herbs) .
+made_from(lillet_blanc, grape) .
+made_from(lime_garnish, lime) .
+made_from(maraschino, cherry) .
+made_from(mezcal, agave) .
+made_from(nutmeg_garnish, nutmeg) .
+made_from(olive_garnish, olive) .
+made_from(orange_bitters, herbs) .
+made_from(orange_bitters, orange) .
+made_from(orange_garnish, orange) .
+made_from(peychauds_bitters, herbs) .
+made_from(prosecco, grape) .
+made_from(rum, sugarcane) .
+made_from(rye_whiskey, rye) .
+made_from(sugar, sugarcane) .
+made_from(sweet_vermouth, grape) .
+made_from(whisky, grain) .
+made_from(yellow_chartreuse, herbs) .
+
+allergen(dairy) .
+allergen(egg) .
+allergen(soy) .
+
+cocktail(negroni) .
+has_part(negroni, gin) .
+has_part(negroni, campari) .
+has_part(negroni, sweet_vermouth) .
+has_garnish(negroni, orange_garnish) .
+served_in(negroni, old_fashioned_glass) .
+prepared_by(negroni, stirred) .
+
+
+cocktail(kingston_negroni) .
+has_part(kingston_negroni, jamaican_rum) .
+has_part(kingston_negroni, campari) .
+has_part(kingston_negroni, sweet_vermouth) .
+has_garnish(kingston_negroni, orange_garnish) .
+served_in(kingston_negroni, old_fashioned_glass) .
+prepared_by(kingston_negroni, stirred) .
+
+
+cocktail(old_pal) .
+has_part(old_pal, canadian_whisky) .
+has_part(old_pal, campari) .
+has_part(old_pal, dry_vermouth) .
+has_garnish(old_pal, lemon_garnish) .
+served_in(old_pal, cocktail_glass) .
+prepared_by(old_pal, stirred) .
+
+cocktail(milano_torino) .
+has_part(milano_torino, campari) .
+has_part(milano_torino, sweet_vermouth) .
+has_garnish(milano_torino, orange_garnish) .
+served_in(milano_torino, old_fashioned_glass) .
+prepared_by(milano_torino, built) .
+
+cocktail(americano) .
+has_part(americano, campari) .
+has_part(americano, sweet_vermouth) .
+has_accent(americano, soda_water) .
+has_garnish(americano, orange_garnish) .
+has_garnish(americano, lemon_garnish) .
+served_in(americano, old_fashioned_glass) .
+prepared_by(americano, built) .
+
+
+
+cocktail(negroni_sbagliato) .
+has_part(negroni_sbagliato, campari) .
+has_part(negroni_sbagliato, sweet_vermouth) .
+has_accent(negroni_sbagliato, prosecco) .
+has_garnish(negroni_sbagliato, orange_garnish) .
+served_in(negroni_sbagliato, old_fashioned_glass) .
+prepared_by(negroni_sbagliato, built) .
+
+cocktail(last_word) .
+has_part(last_word, gin) .
+has_part(last_word, green_chartreuse) .
+has_part(last_word, maraschino) .
+has_part(last_word, lime_juice) .
+served_in(last_word, cocktail_glass) .
+prepared_by(last_word, shaken) .
+
+cocktail(final_ward) .
+has_part(final_ward, rye_whiskey) .
+has_part(final_ward, green_chartreuse) .
+has_part(final_ward, maraschino) .
+has_part(final_ward, lemon_juice) .
+served_in(final_ward, cocktail_glass) .
+prepared_by(final_ward, shaken) .
+
+cocktail(paper_plane) .
+has_part(paper_plane, bourbon) .
+has_part(paper_plane, aperol) .
+has_part(paper_plane, amaro_nonino) .
+has_part(paper_plane, lemon_juice) .
+served_in(paper_plane, cocktail_glass) .
+prepared_by(paper_plane, shaken) .
+
+cocktail(naked_and_famous) .
+has_part(naked_and_famous, mezcal) .
+has_part(naked_and_famous, yellow_chartreuse) .
+has_part(naked_and_famous, aperol) .
+has_part(naked_and_famous, lime_juice) .
+served_in(naked_and_famous, cocktail_glass) .
+prepared_by(naked_and_famous, shaken) .
+
+cocktail(corpse_reviver_no_2) .
+has_part(corpse_reviver_no_2, gin) .
+has_part(corpse_reviver_no_2, lillet_blanc) .
+has_part(corpse_reviver_no_2, cointreau) .
+has_part(corpse_reviver_no_2, lemon_juice) .
+has_accent(corpse_reviver_no_2, absinthe) .
+has_garnish(corpse_reviver_no_2, orange_garnish) .
+served_in(corpse_reviver_no_2, cocktail_glass) .
+prepared_by(corpse_reviver_no_2, shaken) .
+
+cocktail(bijou) .
+has_part(bijou, gin) .
+has_part(bijou, green_chartreuse) .
+has_part(bijou, sweet_vermouth) .
+has_accent(bijou, orange_bitters) .
+has_garnish(bijou, cherry_garnish) .
+served_in(bijou, cocktail_glass) .
+prepared_by(bijou, stirred) .
+
+cocktail(fifty_fifty_martini) .
+has_part(fifty_fifty_martini, gin) .
+has_part(fifty_fifty_martini, dry_vermouth) .
+has_garnish(fifty_fifty_martini, olive_garnish) .
+served_in(fifty_fifty_martini, coupe) .
+prepared_by(fifty_fifty_martini, stirred) .
+
+cocktail(hanky_panky) .
+has_part(hanky_panky, gin) .
+has_part(hanky_panky, sweet_vermouth) .
+has_accent(hanky_panky, fernet_branca) .
+has_garnish(hanky_panky, orange_garnish) .
+served_in(hanky_panky, cocktail_glass) .
+prepared_by(hanky_panky, stirred) .
+
+cocktail(mezcal_negroni) .
+has_part(mezcal_negroni, mezcal) .
+has_part(mezcal_negroni, campari) .
+has_part(mezcal_negroni, sweet_vermouth) .
+has_garnish(mezcal_negroni, orange_garnish) .
+served_in(mezcal_negroni, old_fashioned_glass) .
+prepared_by(mezcal_negroni, stirred) .
+
+cocktail(contessa) .
+has_part(contessa, gin) .
+has_part(contessa, aperol) .
+has_part(contessa, dry_vermouth) .
+has_garnish(contessa, orange_garnish) .
+served_in(contessa, old_fashioned_glass) .
+prepared_by(contessa, stirred) .
+
+cocktail(la_condesa) .
+has_part(la_condesa, mezcal) .
+has_part(la_condesa, calvados) .
+has_part(la_condesa, sweet_vermouth) .
+has_garnish(la_condesa, cherry_garnish) .
+served_in(la_condesa, old_fashioned_glass) .
+prepared_by(la_condesa, stirred) .
+
+cocktail(blood_and_sand) .
+has_part(blood_and_sand, scotch) .
+has_part(blood_and_sand, sweet_vermouth) .
+has_part(blood_and_sand, cherry_liqueur) .
+has_part(blood_and_sand, orange_juice) .
+has_garnish(blood_and_sand, orange_garnish) .
+served_in(blood_and_sand, cocktail_glass) .
+prepared_by(blood_and_sand, shaken) .
+
+
+
+
+cocktail(angel_face) .
+has_part(angel_face, gin) .
+has_part(angel_face, apricot_brandy) .
+has_part(angel_face, calvados) .
+served_in(angel_face, cocktail_glass) .
+prepared_by(angel_face, shaken) .
+
+cocktail(alexander) .
+has_part(alexander, cognac) .
+has_part(alexander, creme_de_cacao) .
+has_part(alexander, cream) .
+has_garnish(alexander, nutmeg_garnish) .
+served_in(alexander, cocktail_glass) .
+prepared_by(alexander, shaken) .
+
+cocktail(grasshopper) .
+has_part(grasshopper, creme_de_menthe) .
+has_part(grasshopper, creme_de_cacao) .
+has_part(grasshopper, cream) .
+served_in(grasshopper, cocktail_glass) .
+prepared_by(grasshopper, shaken) .
+
+cocktail(mimosa) .
+has_part(mimosa, orange_juice) .
+has_part(mimosa, prosecco) .
+has_garnish(mimosa, orange_garnish) .
+served_in(mimosa, flute) .
+prepared_by(mimosa, built) .
+
+cocktail(carajillo) .
+has_part(carajillo, licor_43) .
+has_part(carajillo, espresso) .
+served_in(carajillo, old_fashioned_glass) .
+prepared_by(carajillo, shaken) .
+
+cocktail(old_fashioned) .
+has_part(old_fashioned, bourbon) .
+has_accent(old_fashioned, sugar) .
+has_accent(old_fashioned, angostura_bitters) .
+has_garnish(old_fashioned, lemon_garnish) .
+has_garnish(old_fashioned, orange_garnish) .
+served_in(old_fashioned, old_fashioned_glass) .
+prepared_by(old_fashioned, built) .
+
+
+cocktail(sazerac) .
+has_part(sazerac, cognac) .
+has_accent(sazerac, absinthe) .
+has_accent(sazerac, sugar) .
+has_accent(sazerac, peychauds_bitters) .
+has_garnish(sazerac, lemon_garnish) .
+served_in(sazerac, old_fashioned_glass) .
+prepared_by(sazerac, stirred) .
+% defines both class and roles hierarchy
+kind_of(?X, ?Y) :- is_a(?X, ?Y) .
+kind_of(?X, ?Z) :- is_a(?X, ?Y), kind_of(?Y, ?Z) .
+
+has_ingredient(?C, ?I) :- has_part(?C, ?I) .
+has_ingredient(?C, ?I) :- has_accent(?C, ?I) .
+
+ingredient_kind(?C, ?I) :- has_ingredient(?C, ?I) .
+ingredient_kind(?C, ?K) :- has_ingredient(?C, ?I), kind_of(?I, ?K) .
+
+spirit_free(?C) :- cocktail(?C), ~ingredient_kind(?C, spirit) .
+held(?I) :- in_stock(?I) .
+held(?I) :- can_make(?C), has_ingredient(?C, ?I) .
+available(?I) :- held(?I) .
+available(?K) :- held(?I), kind_of(?I, ?K) .
+
+lacks(?C, ?I) :- has_ingredient(?C, ?I), ~available(?I) .
+incomplete(?C) :- lacks(?C, ?I) .
+makeable(?C) :- cocktail(?C), ~incomplete(?C) .
+% rules for madeFrom
+made_from_any(?X, ?Y) :- made_from(?X, ?Y) .
+made_from_any(?X, ?Y) :- kind_of(?X, ?K), made_from(?K, ?Y) .
+
+derived_from(?X, ?Y) :- made_from_any(?X, ?Y) .
+derived_from(?X, ?Z) :- made_from_any(?X, ?Y), derived_from(?Y, ?Z) .
+derived_from(?X, ?K) :- derived_from(?X, ?Y), kind_of(?Y, ?K) .
+
+% nemo has a saved word contains so we can't use the same exact word as in OWL hence has_material (error 101)
+has_material(?C, ?X) :- has_ingredient(?C, ?I), derived_from(?I, ?X) .
+has_material(?C, ?X) :- has_garnish(?C, ?G), derived_from(?G, ?X) .
+
+free_of(?C, ?A) :- cocktail(?C), allergen(?A), ~has_material(?C, ?A) .
+dairy_cocktail(?C) :- has_material(?C, dairy) .
+citrus_cocktail(?C) :- has_material(?C, citrus) .
+stemmed(?G) :- has_component(?G, stem) .
+stemmed_cocktail(?C) :- served_in(?C, ?G), stemmed(?G) .
+
+needs_tool(?C, ?T) :- prepared_by(?C, ?M), requires_tool(?M, ?T) .
+needs_shaker(?C) :- needs_tool(?C, shaker) .
+no_shaker(?C) :- cocktail(?C), ~needs_shaker(?C) .
+shares_two_parts(?A, ?B) :- has_part(?A, ?X), has_part(?B, ?X),
+    has_part(?A, ?Y), has_part(?B, ?Y), ?X != ?Y, ?A != ?B .
+
+extra_part(?B) :- cocktail(?B), has_part(?B, ?X), ~has_part(milano_torino, ?X) .
+missing_part(?B) :- cocktail(?B), has_part(milano_torino, ?X), ~has_part(?B, ?X) .
+same_parts_as_mt(?B) :- cocktail(?B), ~extra_part(?B), ~missing_part(?B) .
+has_some_accent(?B) :- has_accent(?B, ?A) .
+mt_variant(?B) :- same_parts_as_mt(?B), has_some_accent(?B), ?B != milano_torino .
+% asks questions (queries) about class hierarchy
+campari_cocktail(?C) :- has_ingredient(?C, campari) .
+spirit_cocktail(?C) :- has_part(?C, ?I), kind_of(?I, spirit) .
+citrus_juice_cocktail(?C) :- has_part(?C, ?I), kind_of(?I, citrus_juice) .
+@export campari_cocktail :- csv {} .
+@export spirit_free :- csv {} .
+@export spirit_cocktail :- csv {} .
+@export citrus_juice_cocktail :- csv {} .
+also_makeable(?C) :- makeable(?C), ~can_make(?C) .
+bijou_shopping(?I) :- lacks(bijou, ?I) .
+@export makeable :- csv {} .
+@export also_makeable :- csv {} .
+@export bijou_shopping :- csv {} .
+@export dairy_cocktail :- csv {} .
+@export citrus_cocktail :- csv {} .
+@export free_of :- csv {} .
+shaken_cocktail(?C) :- prepared_by(?C, shaken) .
+@export shaken_cocktail :- csv {} .
+@export stemmed_cocktail :- csv {} .
+@export needs_shaker :- csv {} .
+@export no_shaker :- csv {} .
+negroni_like(?B) :- shares_two_parts(negroni, ?B) .
+@export negroni_like :- csv {} .
+@export mt_variant :- csv {} .
+in_stock(gin) .
+in_stock(campari) .
+in_stock(sweet_vermouth) .
+in_stock(soda_water) .
