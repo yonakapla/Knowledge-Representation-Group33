@@ -196,168 +196,10 @@
     <!-- http://webprotege.stanford.edu/R4KrSbeH2ixuoJDDxBDr4p -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R4KrSbeH2ixuoJDDxBDr4p">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/R77eLfaXSDml6CGTLhcfzSH"/>
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4d8d2c6d_6c62_49c3_b039_2592bf99d23c"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RBNld9uMEAxgmeoaluLV0so"/>
         <rdfs:label>Contessa</rdfs:label>
     </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/R77eLfaXSDml6CGTLhcfzSH -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/R77eLfaXSDml6CGTLhcfzSH">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/R7Ir6QKpnl3999j7KRPE4p8"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/R7Ir6QKpnl3999j7KRPE4p8 -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/R7Ir6QKpnl3999j7KRPE4p8">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/R7jbVaPg14supAAWDHVmsB4"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/R7jbVaPg14supAAWDHVmsB4 -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/R7jbVaPg14supAAWDHVmsB4">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/R833f7wGhdFRuaVrCBqzk23"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/R833f7wGhdFRuaVrCBqzk23 -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/R833f7wGhdFRuaVrCBqzk23">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/R8B8dcNzoCVQNqI2VldFUBl"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/R8B8dcNzoCVQNqI2VldFUBl -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/R8B8dcNzoCVQNqI2VldFUBl">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/R8CtTSfQYPwbgBNDcXwOKBD"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/R8CtTSfQYPwbgBNDcXwOKBD -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/R8CtTSfQYPwbgBNDcXwOKBD">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/R8Le5RcSw8PQ8zvIBwTZ3Bw"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/R8Le5RcSw8PQ8zvIBwTZ3Bw -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/R8Le5RcSw8PQ8zvIBwTZ3Bw">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/R9ZLgSZVVhlkNgjWrEoRCXR"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/R9ZLgSZVVhlkNgjWrEoRCXR -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/R9ZLgSZVVhlkNgjWrEoRCXR">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/R9Zf4vL2yMZaS3qBU6DkUOm"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/R9Zf4vL2yMZaS3qBU6DkUOm -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/R9Zf4vL2yMZaS3qBU6DkUOm">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/RBiThLJIAk3zZEqXa7efqFc"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/RBiThLJIAk3zZEqXa7efqFc -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/RBiThLJIAk3zZEqXa7efqFc">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/RDJaCmAKUWviwX3UkN01gRG"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/RDJaCmAKUWviwX3UkN01gRG -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/RDJaCmAKUWviwX3UkN01gRG">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/RDpgESnDcZBz8d5gZHKjE04"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/RDpgESnDcZBz8d5gZHKjE04 -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/RDpgESnDcZBz8d5gZHKjE04">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/RDxWRJ4BDwLHOsDDrAWKgvq"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/RDxWRJ4BDwLHOsDDrAWKgvq -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/RDxWRJ4BDwLHOsDDrAWKgvq">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/RFKkbEK3e9ZYwM6Xrakzxz"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/RFKkbEK3e9ZYwM6Xrakzxz -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/RFKkbEK3e9ZYwM6Xrakzxz">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/RFpQoqF6EWcFgeSph95yAd"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/RFpQoqF6EWcFgeSph95yAd -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/RFpQoqF6EWcFgeSph95yAd">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/ROv5okU8v3vEeWKhO6nO4g"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/ROv5okU8v3vEeWKhO6nO4g -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/ROv5okU8v3vEeWKhO6nO4g">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/RbNnf814fx6BIF1bcKZ187"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/RbNnf814fx6BIF1bcKZ187 -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/RbNnf814fx6BIF1bcKZ187">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/RmsM3lDJBiqkFuxVtK0rwG"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/RmsM3lDJBiqkFuxVtK0rwG -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/RmsM3lDJBiqkFuxVtK0rwG">
-        <owl:equivalentClass rdf:resource="http://webprotege.stanford.edu/Rsnk7IxQH2q9LkS9WDX54Y"/>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/Rsnk7IxQH2q9LkS9WDX54Y -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/Rsnk7IxQH2q9LkS9WDX54Y">
-        <owl:equivalentClass rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
-    </owl:Class>
-    
-
-
-    <!-- http://www.w3.org/2002/07/owl#Nothing -->
-
-    <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Nothing"/>
     
 
 
@@ -410,7 +252,8 @@
     <!-- http://webprotege.stanford.edu/R77eLfaXSDml6CGTLhcfzSH -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R77eLfaXSDml6CGTLhcfzSH">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RnooTbiaMbmOmaMnO2hZfo"/>
         <rdfs:label>NakedAndFamous</rdfs:label>
     </owl:Class>
     
@@ -419,7 +262,9 @@
     <!-- http://webprotege.stanford.edu/R7Ir6QKpnl3999j7KRPE4p8 -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R7Ir6QKpnl3999j7KRPE4p8">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4d8d2c6d_6c62_49c3_b039_2592bf99d23c"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_7a140234_6fd5_4524_8d40_2335ef244b1c"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8ayLcsRw9zvYOF6p885WD8"/>
         <rdfs:label>OldFashioned</rdfs:label>
     </owl:Class>
     
@@ -482,7 +327,8 @@
     <!-- http://webprotege.stanford.edu/R7jbVaPg14supAAWDHVmsB4 -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R7jbVaPg14supAAWDHVmsB4">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RnooTbiaMbmOmaMnO2hZfo"/>
         <rdfs:label>LastWord</rdfs:label>
     </owl:Class>
     
@@ -544,7 +390,8 @@
     <!-- http://webprotege.stanford.edu/R833f7wGhdFRuaVrCBqzk23 -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R833f7wGhdFRuaVrCBqzk23">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RnooTbiaMbmOmaMnO2hZfo"/>
         <rdfs:label>CorpseReviverNo2</rdfs:label>
     </owl:Class>
     
@@ -591,7 +438,9 @@
     <!-- http://webprotege.stanford.edu/R8B8dcNzoCVQNqI2VldFUBl -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R8B8dcNzoCVQNqI2VldFUBl">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4d8d2c6d_6c62_49c3_b039_2592bf99d23c"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_7a140234_6fd5_4524_8d40_2335ef244b1c"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8ayLcsRw9zvYOF6p885WD8"/>
         <rdfs:label>Sazerac</rdfs:label>
     </owl:Class>
     
@@ -600,7 +449,10 @@
     <!-- http://webprotege.stanford.edu/R8CtTSfQYPwbgBNDcXwOKBD -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R8CtTSfQYPwbgBNDcXwOKBD">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4d8d2c6d_6c62_49c3_b039_2592bf99d23c"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_aa22a92c_d204_409e_a53c_98f2bbf75809"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RBNld9uMEAxgmeoaluLV0so"/>
         <rdfs:label>Bijou</rdfs:label>
     </owl:Class>
     
@@ -618,7 +470,9 @@
     <!-- http://webprotege.stanford.edu/R8Le5RcSw8PQ8zvIBwTZ3Bw -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R8Le5RcSw8PQ8zvIBwTZ3Bw">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_2843f1d8_74e1_40ec_94d8_c5267d38553a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_789fdbd7_48e5_4f2e_9ac4_dd98d0af9a53"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_7a140234_6fd5_4524_8d40_2335ef244b1c"/>
         <rdfs:label>NegroniSbagliato</rdfs:label>
     </owl:Class>
     
@@ -765,7 +619,9 @@
     <!-- http://webprotege.stanford.edu/R9ZLgSZVVhlkNgjWrEoRCXR -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R9ZLgSZVVhlkNgjWrEoRCXR">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_2843f1d8_74e1_40ec_94d8_c5267d38553a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_789fdbd7_48e5_4f2e_9ac4_dd98d0af9a53"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_7a140234_6fd5_4524_8d40_2335ef244b1c"/>
         <rdfs:label>Americano</rdfs:label>
     </owl:Class>
     
@@ -774,7 +630,8 @@
     <!-- http://webprotege.stanford.edu/R9Zf4vL2yMZaS3qBU6DkUOm -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/R9Zf4vL2yMZaS3qBU6DkUOm">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RnooTbiaMbmOmaMnO2hZfo"/>
         <rdfs:label>BloodAndSand</rdfs:label>
     </owl:Class>
     
@@ -972,7 +829,8 @@
     <!-- http://webprotege.stanford.edu/RBiThLJIAk3zZEqXa7efqFc -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RBiThLJIAk3zZEqXa7efqFc">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RBNld9uMEAxgmeoaluLV0so"/>
         <rdfs:label>FiftyFiftyMartini</rdfs:label>
     </owl:Class>
     
@@ -1179,7 +1037,8 @@
     <!-- http://webprotege.stanford.edu/RDJaCmAKUWviwX3UkN01gRG -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RDJaCmAKUWviwX3UkN01gRG">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_0a6fe001_a34e_4d33_b493_6a55ccc7b09a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RBNld9uMEAxgmeoaluLV0so"/>
         <rdfs:label>MezcalNegroni</rdfs:label>
     </owl:Class>
     
@@ -1282,7 +1141,10 @@
     <!-- http://webprotege.stanford.edu/RDpgESnDcZBz8d5gZHKjE04 -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RDpgESnDcZBz8d5gZHKjE04">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4d8d2c6d_6c62_49c3_b039_2592bf99d23c"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_aa22a92c_d204_409e_a53c_98f2bbf75809"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RBNld9uMEAxgmeoaluLV0so"/>
         <rdfs:label>HankyPanky</rdfs:label>
     </owl:Class>
     
@@ -1327,7 +1189,8 @@
     <!-- http://webprotege.stanford.edu/RDxWRJ4BDwLHOsDDrAWKgvq -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RDxWRJ4BDwLHOsDDrAWKgvq">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RnooTbiaMbmOmaMnO2hZfo"/>
         <rdfs:label>PaperPlane</rdfs:label>
     </owl:Class>
     
@@ -1372,7 +1235,8 @@
     <!-- http://webprotege.stanford.edu/RFKkbEK3e9ZYwM6Xrakzxz -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RFKkbEK3e9ZYwM6Xrakzxz">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_0a6fe001_a34e_4d33_b493_6a55ccc7b09a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RBNld9uMEAxgmeoaluLV0so"/>
         <rdfs:label>Negroni</rdfs:label>
     </owl:Class>
     
@@ -1381,7 +1245,9 @@
     <!-- http://webprotege.stanford.edu/RFpQoqF6EWcFgeSph95yAd -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RFpQoqF6EWcFgeSph95yAd">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_34d981a7_38f8_4b84_a028_bb639b86f9ad"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RBNld9uMEAxgmeoaluLV0so"/>
         <rdfs:label>OldPal</rdfs:label>
     </owl:Class>
     
@@ -1399,7 +1265,9 @@
     <!-- http://webprotege.stanford.edu/ROv5okU8v3vEeWKhO6nO4g -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/ROv5okU8v3vEeWKhO6nO4g">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_0a6fe001_a34e_4d33_b493_6a55ccc7b09a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_789fdbd7_48e5_4f2e_9ac4_dd98d0af9a53"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_7a140234_6fd5_4524_8d40_2335ef244b1c"/>
         <rdfs:label>MilanoTorino</rdfs:label>
     </owl:Class>
     
@@ -1470,7 +1338,8 @@
     <!-- http://webprotege.stanford.edu/RbNnf814fx6BIF1bcKZ187 -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RbNnf814fx6BIF1bcKZ187">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_0a6fe001_a34e_4d33_b493_6a55ccc7b09a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RBNld9uMEAxgmeoaluLV0so"/>
         <rdfs:label>KingstonNegroni</rdfs:label>
     </owl:Class>
     
@@ -1497,7 +1366,7 @@
     <!-- http://webprotege.stanford.edu/RmsM3lDJBiqkFuxVtK0rwG -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RmsM3lDJBiqkFuxVtK0rwG">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RBNld9uMEAxgmeoaluLV0so"/>
         <rdfs:label>LaCondesa</rdfs:label>
     </owl:Class>
     
@@ -1545,7 +1414,8 @@
     <!-- http://webprotege.stanford.edu/Rsnk7IxQH2q9LkS9WDX54Y -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/Rsnk7IxQH2q9LkS9WDX54Y">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/OWLClass_4c4fdb1a_afad_4396_b652_5f814ddd0b9a"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RnooTbiaMbmOmaMnO2hZfo"/>
         <rdfs:label>FinalWard</rdfs:label>
     </owl:Class>
     
