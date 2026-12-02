@@ -6,7 +6,7 @@ derived_from(?X, ?Y) :- made_from_any(?X, ?Y) .
 derived_from(?X, ?Z) :- made_from_any(?X, ?Y), derived_from(?Y, ?Z) .
 derived_from(?X, ?K) :- derived_from(?X, ?Y), kind_of(?Y, ?K) .
 
-% Not "contains": Nemo reserves that name for a built-in function (error 101).
+% nemo has a saved word contains so we can't use the same exact word as in OWL hence has_material (error 101)
 has_material(?C, ?X) :- has_ingredient(?C, ?I), derived_from(?I, ?X) .
 has_material(?C, ?X) :- has_garnish(?C, ?G), derived_from(?G, ?X) .
 
