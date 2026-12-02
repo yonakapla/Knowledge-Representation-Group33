@@ -1,0 +1,15 @@
+reasoner,tool,input,run,seconds
+Nemo,web app,none,1,0.1
+Nemo,web app,q9,1,0.1
+Nemo,web app,q10,1,0.1
+Nemo,web app,q11,1,0.1
+Nemo,web app,q12,1,0.2
+HermiT 1.4.3,Protégé 5.6.9,none,1,0.135
+HermiT 1.4.3,Protégé 5.6.9,none,2,0.067
+HermiT 1.4.3,Protégé 5.6.9,none,3,0.049
+HermiT 1.4.3,Protégé 5.6.9,q9,1,0.135
+HermiT 1.4.3,Protégé 5.6.9,q9,2,0.064
+HermiT 1.4.3,Protégé 5.6.9,q9,3,0.056
+HermiT 1.4.3,Protégé 5.6.9,q11,1,0.052
+HermiT 1.4.3,Protégé 5.6.9,q11,2,0.046
+HermiT 1.4.3,Protégé 5.6.9,q11,3,0.047
