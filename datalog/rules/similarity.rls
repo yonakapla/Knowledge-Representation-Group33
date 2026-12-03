@@ -6,3 +6,8 @@ missing_part(?B) :- cocktail(?B), has_part(milano_torino, ?X), ~has_part(?B, ?X)
 same_parts_as_mt(?B) :- cocktail(?B), ~extra_part(?B), ~missing_part(?B) .
 has_some_accent(?B) :- has_accent(?B, ?A) .
 mt_variant(?B) :- same_parts_as_mt(?B), has_some_accent(?B), ?B != milano_torino .
+
+daiquiri_family(?C) :- has_part(?C, ?S), kind_of(?S, spirit), has_part(?C, ?J), kind_of(?J, citrus_juice), prepared_by(?C, shaken) .
+martini_family(?C) :- has_part(?C, ?S), kind_of(?S, spirit), has_part(?C, ?W), kind_of(?W, aromatised_wine), prepared_by(?C, stirred) .
+old_fashioned_family(?C) :- has_part(?C, ?S), kind_of(?S, spirit), has_accent(?C, ?W), kind_of(?W, sweetener), has_accent(?C, ?B), kind_of(?B, bitters) .
+negroni_family(?C) :- has_part(?C, campari), has_part(?C, sweet_vermouth) .
