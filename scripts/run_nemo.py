@@ -36,6 +36,12 @@ def full_bars():
     return [BARS / "no_bar.rls"] + sorted(BARS.glob("*_full.rls"))
 
 
+def add_results_prefix(answers_folder):
+    for answer in answers_folder.glob("*.csv"):
+        if not answer.name.startswith("results-"):
+            answer.replace(answer.with_name(f"results-{answer.name}"))
+
+
 def main():
     rows = []
     for full_bar in full_bars():
@@ -43,6 +49,7 @@ def main():
         for run in range(1, RUNS + 1):
             seconds = run_nemo(full_bar, ANSWERS / bar)
             rows.append([bar, run, f"{seconds:.3f}"])
+        add_results_prefix(ANSWERS / bar)
         print(f"{bar}: answers in {ANSWERS / bar}")
     write_times(TIMES, rows)
     print(f"{len(rows)} runs written to {TIMES}")
