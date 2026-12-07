@@ -26,7 +26,7 @@ The two formalizations treat missing information in opposite ways:
 | Assumption | Open world: what is not entailed is unknown | Closed world: what is not derived is false |
 | Recipes | Classes with partial definitions and closure axioms | Facts |
 | Reasoning about absence | Closure axioms and disjoint ingredient kinds | Stratified negation |
-| Expressivity | Within the description logic SRQ | Recursion, stratified negation and inequality |
+| Expressivity | Within the description logic SRQ |  stratified negation and inequality |
 | Reasoner | HermiT (through owlapy) | Nemo |
 
 ## Features
@@ -89,7 +89,7 @@ python3 -m venv .venv
 3. Install Nemo by following the instructions on its [GitHub page](https://github.com/knowsys/nemo), and check that `nmo --version` works.
 
 4. Point `JAVA_HOME` at a Java 17 installation. With Homebrew on macOS:
-
+   (Assumes installation via brew)
 ```bash
 export JAVA_HOME=/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home
 ```
